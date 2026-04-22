@@ -1,0 +1,67 @@
+.header {
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 56px;
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid #ffffff0a;
+    padding: 0 20px;
+}
+
+.mangaTitle {
+    font-family: var(--font-heading);
+    font-size: 18px;
+    color: var(--color-muted);
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 200px;
+}
+
+.mangaTitle:hover {
+    color: var(--color-text);
+}
+
+.centerGroup {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    flex: 1;
+    margin-right: 100px;
+
+}
+
+.navBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: transparent;
+    border: none;
+    color: var(--color-text);
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.navBtn:hover {
+    color: var(--color-accent);
+}
+
+.chapterTitle {
+    font-family: var(--font-heading);
+    font-size: 15px;
+    cursor: pointer;
+    padding: 6px 14px;
+    white-space: nowrap;
+    transition: all 0.2s;
+}
+
+.chapterTitle:hover {
+    color: var(--color-accent);
+}

@@ -1,0 +1,10 @@
+:root {
+  --font-heading: 'Rajdhani', sans-serif;
+  --font-body: 'Nunito', sans-serif;
+  
+  --color-bg: #0f0f0f;
+  --color-surface: #1a1a1a;
+  --color-accent: #e63946;
+  --color-text: #e0e0e0;
+  --color-muted: #666;
+}

@@ -1,0 +1,77 @@
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    margin-bottom: 16px;
+}
+
+.sortBtn,
+.addBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    color: var(--color-muted);
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+
+.sortBtn:hover,
+.addBtn:hover {
+    color: var(--color-accent);
+}
+
+.sortBtn {
+    padding: 5px 7px 5px 0;
+    border-right: 1px solid var(--color-muted);
+    font-size: 13px;
+}
+
+.addBtn {
+    padding: 5px 0 5px 5px;
+}
+
+.sortBtn.unauthorized {
+    border-right: none;
+}
+
+.addBtn.unauthorized {
+    display: none;
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.chapter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+
+.chapter:hover {
+    background: #ffffff08;
+    border-color: #ffffff10;
+}
+
+.chapterTitle {
+    font-family: var(--font-heading);
+    font-size: 15px;
+}
+
+.chapterMeta {
+    display: flex;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--color-muted);
+}

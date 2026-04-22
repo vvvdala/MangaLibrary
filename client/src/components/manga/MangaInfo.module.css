@@ -1,0 +1,51 @@
+.description {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    white-space: pre-line;
+}
+
+.sectionTitle{
+    font-family: var(--font-heading);
+    font-size: 14px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    color: var(--color-muted);
+}
+
+.tags,
+.genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tag,
+.genre {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: default;
+    transition: background 0.15s, color 0.15s;
+}
+
+.tag {
+    background: #ffffff0f;
+    border: 1px solid #ffffff15;
+}
+
+.tag:hover {
+    background: #ffffff18;
+}
+
+.genre {
+    background: transparent;
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+}
+
+.genre:hover {
+    background: var(--color-accent);
+    color: #fff;
+}

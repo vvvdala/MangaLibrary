@@ -1,0 +1,125 @@
+.page {
+    max-width: 560px;
+    margin: 90px auto 40px;
+    padding: 0 32px 60px;
+}
+
+.title {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--color-text);
+    margin-bottom: 32px;
+}
+
+.card {
+    background: var(--color-surface);
+    border: 1px solid #ffffff0a;
+    border-radius: 16px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.avatarSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatarPreview {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #ffffff15;
+}
+
+.avatarPlaceholder {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background: #ffffff08;
+    border: 2px dashed #ffffff20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    color: var(--color-muted);
+}
+
+.avatarLabel {
+    padding: 7px 18px;
+    background: transparent;
+    border: 1px solid #ffffff20;
+    border-radius: 8px;
+    color: var(--color-muted);
+    font-family: var(--font-heading);
+    font-size: 13px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.avatarLabel:hover {
+    border-color: var(--color-accent);
+    color: var(--color-text);
+}
+
+.hiddenInput {
+    display: none;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-family: var(--font-heading);
+    font-size: 13px;
+    color: var(--color-muted);
+}
+
+.input {
+    padding: 11px 16px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.input:focus {
+    border-color: var(--color-accent);
+}
+
+.input::placeholder {
+    color: var(--color-muted);
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #e63946, #c1121f);
+    box-shadow: 0 4px 15px #e6394640;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.2s;
+    margin-top: 4px;
+}
+
+.submitBtn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}

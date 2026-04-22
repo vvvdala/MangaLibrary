@@ -1,0 +1,61 @@
+/**
+ * @param { import("knex").Knex } knex
+ * @returns { Promise<void> }
+ */
+export async function seed(knex) {
+  // Deletes ALL existing entries
+  await knex("Tag").del();
+
+  await knex("Tag").insert([
+    { Id: 1, Name: "Martial Arts" },
+    { Id: 2, Name: "Magic" },
+    { Id: 3, Name: "School" },
+    { Id: 4, Name: "Demons" },
+    { Id: 5, Name: "Super Power" },
+    { Id: 6, Name: "Friendship" },
+    { Id: 7, Name: "Revenge" },
+    { Id: 8, Name: "Survival" },
+    { Id: 9, Name: "Monsters" },
+    { Id: 10, Name: "Samurai" },
+    { Id: 11, Name: "Pirates" },
+    { Id: 12, Name: "Ninja" },
+    { Id: 13, Name: "Dragons" },
+    { Id: 14, Name: "Adventure" },
+    { Id: 15, Name: "War" },
+    { Id: 16, Name: "Romance" },
+    { Id: 17, Name: "Comedy" },
+    { Id: 18, Name: "Tragedy" },
+    { Id: 19, Name: "Mystery" },
+    { Id: 20, Name: "Detective" },
+    { Id: 21, Name: "Psychological" },
+    { Id: 22, Name: "Sports" },
+    { Id: 23, Name: "Music" },
+    { Id: 24, Name: "Game" },
+    { Id: 25, Name: "Cyberpunk" },
+    { Id: 26, Name: "Steampunk" },
+    { Id: 27, Name: "Post-Apocalyptic" },
+    { Id: 28, Name: "Zombies" },
+    { Id: 29, Name: "Vampires" },
+    { Id: 30, Name: "Werewolves" },
+    { Id: 31, Name: "Gods" },
+    { Id: 32, Name: "Reincarnation" },
+    { Id: 33, Name: "Time Travel" },
+    { Id: 34, Name: "Alternate Reality" },
+    { Id: 35, Name: "Virtual Reality" },
+    { Id: 36, Name: "Male Protagonist" },
+    { Id: 37, Name: "Female Protagonist" },
+    { Id: 38, Name: "Anti-Hero" },
+    { Id: 39, Name: "Harem" },
+    { Id: 40, Name: "Reverse Harem" },
+    { Id: 41, Name: "Love Triangle" },
+    { Id: 42, Name: "Cooking" },
+    { Id: 43, Name: "Medical" },
+    { Id: 44, Name: "Crime" },
+    { Id: 45, Name: "Mafia" },
+    { Id: 46, Name: "Yakuza" },
+    { Id: 47, Name: "Police" },
+    { Id: 48, Name: "Military" },
+    { Id: 49, Name: "Mecha" },
+    { Id: 50, Name: "Space" },
+  ]);
+};

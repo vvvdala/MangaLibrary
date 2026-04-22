@@ -1,0 +1,43 @@
+.searchbar input {
+    flex: 1;
+    padding: 8px 16px;
+    border: 1px solid #ffffff15;
+    border-radius: 8px 0 0 8px; /* скругляем только левый край */
+    background: var(--color-surface);
+    font-size: 14px;
+    color: var(--color-text);
+    outline: none;
+    caret-color: var(--color-accent);
+    transition: border-color 0.2s;
+}
+
+.searchbar input:focus {
+    border-color: var(--color-accent);
+}
+
+.searchbar input::placeholder {
+    color: var(--color-muted);
+}
+
+.searchBtn {
+    padding: 0 16px;
+    background: var(--color-surface);
+    border: 1px solid #ffffff15;
+    border-left: 0;
+    border-radius: 0 8px 8px 0;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.searchBtn:hover {
+    opacity: 0.85;
+}
+
+.searchbar {
+    display: flex;
+    height: 40px;
+}

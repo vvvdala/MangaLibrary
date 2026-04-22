@@ -1,0 +1,91 @@
+.searchbarContainer {
+    max-width: 600px;
+    margin: 104px auto 0;
+    padding: 0 16px;
+}
+
+.pageWrapper {
+    display: grid;
+    grid-template-columns: 1fr 240px;
+    gap: 25px;
+    padding: 0 32px 40px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.filtersContainer {
+    top: 0;
+    position: sticky;
+    z-index: 1;
+}
+
+.catalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.mangaCard {
+    position: relative;
+    cursor: pointer;
+    border-radius: 10px;
+    background: var(--color-surface);
+    overflow: hidden;
+    border: 1px solid #ffffff0a;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.mangaCard:hover {
+    box-shadow: 0 12px 32px #00000050;
+    transform: translateY(-4px);
+}
+
+.mangaCard img {
+    object-fit: cover;
+    width: 100%;
+    aspect-ratio: 2/3;
+    display: block;
+}
+
+
+.mangaCard h3 {
+    font-family: var(--font-heading);
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 14px;
+    padding: 8px 10px 2px;
+    text-overflow: ellipsis;
+}
+
+.listName {
+    font-size: 12px;
+    padding: 2px 6px;
+    border-radius: 10px;
+    border: 1px solid var(--color-text);
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    color: #fff;
+    top: 6px;
+    right: 6px;
+    position: absolute;
+    z-index: 2;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+
+.mangaCard p {
+    font-size: 12px;
+    padding: 0 10px 10px;
+    color: var(--color-muted);
+}
+
+.emptyText {
+    grid-column: 1 / -1;
+    display: flex;
+    margin-top: 150px;
+    justify-content: center;
+    font-size: 16px;
+    color: var(--color-muted);
+    text-align: center;
+}

@@ -1,0 +1,13 @@
+.profileInformation {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    
+}
+
+.profileInformation img {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    object-fit: cover;
+}

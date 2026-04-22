@@ -1,0 +1,46 @@
+.filtersContainer {
+    background: var(--color-surface);
+    border: 1px solid #ffffff0a;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.filters {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: 520px;
+    overflow-y: auto;
+    scrollbar-width: none;
+}
+
+.filters::-webkit-scrollbar {
+    display: none;
+}
+
+.filters h3 {
+    font-family: var(--font-heading);
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-muted);
+    margin-top: 4px;
+}
+
+.applyBtn {
+    margin-top: 8px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background: var(--color-accent);
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.applyBtn:hover {
+    opacity: 0.85;
+}

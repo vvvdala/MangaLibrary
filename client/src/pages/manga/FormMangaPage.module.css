@@ -1,0 +1,129 @@
+.page {
+    padding: 0 32px 50px;
+    margin: 88px auto 40px;
+    max-width: 720px;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.label {
+    font-family: var(--font-heading);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--color-muted);
+}
+
+.input {
+    padding: 10px 15px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s;
+}
+
+.input:focus {
+    border-color: var(--color-accent);
+}
+
+.input::placeholder {
+    color: var(--color-muted);
+}
+
+.textarea {
+    padding: 10px 14px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    resize: vertical;
+    min-height: 100px;
+    transition: border-color 0.2s;
+}
+
+.textarea:focus {
+    border-color: var(--color-accent);
+}
+
+.textarea::placeholder {
+    color: var(--color-muted);
+}
+
+.coverSection {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-bottom: 24px;
+}
+
+.coverPreview {
+    width: 120px;
+    aspect-ratio: 2/3;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ffffff15;
+}
+
+.fileInputWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+
+.fileInput {
+    padding: 10px 15px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 8px;
+    color: var(--color-muted);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.fileInput::file-selector-button {
+    padding: 4px 12px;
+    margin-right: 12px;
+    background: #ffffff15;
+    border: none;
+    border-radius: 6px;
+    color: var(--color-text);
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.15s;
+}
+
+.fileInput::file-selector-button:hover {
+    background: var(--color-accent);
+}
+
+.submitBtn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background: var(--color-accent);
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 15px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.submitBtn:hover {
+    opacity: 0.85;
+}
+
