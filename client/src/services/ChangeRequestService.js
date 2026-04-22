@@ -6,10 +6,10 @@ export default class ChangeRequestService {
   }
 
   static async approveRequest(id) {
-    return $api.patch(`/request/approve/${id}`);
+    return $api.patch(`/request/approve/${id}`, { moderatorComment: "" });
   }
 
   static async rejectRequest(id) {
-    return $api.patch(`/request/reject/${id}`);
+    return $api.patch(`/request/reject/${id}`, { moderatorComment: "" });
   }
 }
