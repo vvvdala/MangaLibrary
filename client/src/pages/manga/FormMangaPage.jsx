@@ -147,6 +147,18 @@ function FormMangaPage() {
         </div>
 
         <div className={styles.section}>
+          <label className={styles.label}>Name</label>
+          <input
+            type="text"
+            name="name"
+            placeholder="Name"
+            className={styles.input}
+            value={manga.name}
+            onChange={handleChange}
+          />
+        </div>
+
+        <div className={styles.section}>
           <label className={styles.label}>Description</label>
           <textarea
             className={styles.textarea}
