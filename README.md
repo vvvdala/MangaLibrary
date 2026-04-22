@@ -9,6 +9,8 @@
 A full-stack manga reading platform with support for translator teams, chapter management, user lists, and a built-in comment system.
 
 ## Screenshots
+![Login Page](./docs/LoginPage.png)
+![Main Page](./docs/MainPage.png)
 
 ## Tech Stack
 
